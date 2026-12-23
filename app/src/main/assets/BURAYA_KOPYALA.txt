@@ -1,0 +1,1 @@
+atik_model.tflite ve labels.txt dosyalarını bu klasörün (app/src/main/assets/) içine kopyalayın.
