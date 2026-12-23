@@ -40,5 +40,7 @@ dependencies {
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("com.google.android.material:material:1.12.0")
     implementation("androidx.activity:activity-ktx:1.9.2")
-    implementation("com.google.ai.edge.litert:litert:2.1.5")
+    implementation("org.tensorflow:tensorflow-lite:2.17.0")
+
+
 }
